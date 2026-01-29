@@ -1,0 +1,31 @@
+Blastoise Research - App Review Explanation
+
+PURPOSE:
+Market research and trend analysis tool for business intelligence.
+
+PRODUCTS/SCOPES REQUESTED:
+1. Display API - To view and analyze publicly available TikTok videos
+2. Research API - To access trending content, hashtag data, and public metrics
+
+HOW IT WORKS:
+1. Users authenticate via TikTok Login Kit
+2. App accesses public TikTok content (videos, hashtags, trends)
+3. Data is analyzed for market research purposes (trending products, viral content, consumer behavior)
+4. Aggregated insights are generated for business decision-making
+5. No personal user data is stored or shared
+
+USE CASE:
+Business owners and marketers use this app to:
+- Identify trending products and content
+- Analyze consumer preferences
+- Discover viral marketing opportunities
+- Make data-driven business decisions
+
+DATA HANDLING:
+- Only public data is accessed
+- No personal information stored
+- Data used solely for research and analysis
+- Complies with TikTok API Terms and data protection laws
+
+PLATFORMS:
+Web-based application (no mobile apps initially)
